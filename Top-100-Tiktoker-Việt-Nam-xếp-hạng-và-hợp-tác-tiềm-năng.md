@@ -1,0 +1,2 @@
+Bạn có tò mò về những [TikToker Việt Nam](https://miccreative.vn/top-100-tiktoker-noi-tieng-viet-nam/) đang dẫn đầu xu hướng hiện nay? Với sức ảnh hưởng mạnh mẽ trên nền tảng TikTok, các nhà sáng tạo nội dung không chỉ mang đến những video giải trí mà còn tạo ra nhiều xu hướng viral. 
+Cùng khám phá danh sách [các TikToker Việt Nam](https://miccreative.vn/top-100-tiktoker-noi-tieng-viet-nam/) nổi tiếng nhất và xem ai đang thống trị bảng xếp hạng tại đây: https://miccreative.vn/top-100-tiktoker-noi-tieng-viet-nam/
