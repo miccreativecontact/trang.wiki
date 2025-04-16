@@ -1,0 +1,3 @@
+Việc sở hữu một website chuyên nghiệp là bước quan trọng để doanh nghiệp nâng cao uy tín và phát triển thương hiệu trên môi trường số. 
+Tuy nhiên, nhiều người vẫn còn băn khoăn về [chi phí thiết kế website](https://miccreative.vn/gia-thiet-ke-website/) và chưa biết nên lựa chọn gói dịch vụ nào phù hợp. 
+Bài viết từ MIC Creative sẽ cung cấp [bảng giá thiết kế website](https://miccreative.vn/gia-thiet-ke-website/) chi tiết, rõ ràng theo từng nhu cầu, giúp bạn dễ dàng đưa ra quyết định phù hợp với ngân sách và mục tiêu kinh doanh.
