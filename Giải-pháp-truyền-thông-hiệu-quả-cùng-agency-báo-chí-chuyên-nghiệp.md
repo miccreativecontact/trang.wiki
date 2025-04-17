@@ -1,2 +1,2 @@
-Nếu doanh nghiệp của bạn đang tìm kiếm giải pháp truyền thông chuyên nghiệp để nâng cao độ phủ thương hiệu trên các kênh báo chí uy tín, việc hợp tác với một [agency báo chí](https://miccreative.vn/agency-bao-chi/) là lựa chọn không thể bỏ qua. 
+Nếu doanh nghiệp của bạn đang tìm kiếm giải pháp truyền thông chuyên nghiệp để nâng cao độ phủ thương hiệu trên các kênh báo chí uy tín, việc hợp tác với một [**agency báo chí**](https://miccreative.vn/agency-bao-chi/) là lựa chọn không thể bỏ qua. 
 Với kinh nghiệm dày dặn trong việc xây dựng chiến lược truyền thông, các agency này không chỉ giúp bạn tiếp cận đúng đối tượng khách hàng mà còn tối ưu ngân sách một cách hiệu quả. Hãy bắt đầu xây dựng hình ảnh thương hiệu mạnh mẽ từ hôm nay!
