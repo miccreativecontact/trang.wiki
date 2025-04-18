@@ -1,0 +1,2 @@
+Sở hữu nhiều [**đánh giá Google Map**](https://miccreative.vn/dich-vu-danh-gia-google-map/) chất lượng giúp doanh nghiệp nổi bật hơn trong kết quả tìm kiếm và tạo dựng niềm tin với khách hàng. 
+Tham khảo ngay [**dịch vụ đánh giá Google Map**](https://miccreative.vn/dich-vu-danh-gia-google-map/) từ MIC Creative để tối ưu hình ảnh thương hiệu trên nền tảng số.
