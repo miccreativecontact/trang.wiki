@@ -1,0 +1,2 @@
+Bạn đang tìm cách tối ưu hiệu quả kinh doanh online nhưng chưa biết bắt đầu từ đâu? Việc [**thuê chạy quảng cáo Google**](https://miccreative.vn/thue-chay-quang-cao-google/) chính là giải pháp nhanh chóng và hiệu quả giúp sản phẩm, dịch vụ của bạn tiếp cận đúng đối tượng khách hàng tiềm năng. 
+Với kinh nghiệm triển khai hàng trăm chiến dịch quảng cáo lớn nhỏ, MIC Creative sẽ đồng hành cùng bạn để tạo ra những kết quả vượt mong đợi.
