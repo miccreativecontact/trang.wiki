@@ -1,0 +1,3 @@
+Bạn đang cần đẩy mạnh quảng cáo Facebook nhưng lo ngại tài khoản cá nhân bị hạn chế? Dịch vụ [**thuê tài khoản agency**](https://miccreative.vn/cho-thue-tai-khoan-quang-cao-facebook/) tại MIC Creative sẽ giúp bạn triển khai chiến dịch mượt mà hơn, tối ưu ngân sách và tăng khả năng phê duyệt quảng cáo.
+
+Tài khoản agency có độ uy tín cao, ít bị checkpoint và dễ scale ngân sách – lựa chọn thông minh cho các cá nhân, doanh nghiệp đang chạy ads chuyên nghiệp.
