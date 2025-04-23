@@ -1,0 +1,3 @@
+Trong hoạt động truyền thông, đặc biệt là khi ra mắt sản phẩm mới, tổ chức sự kiện hay xử lý khủng hoảng, việc sử dụng thông cáo báo chí là bước đi quan trọng để truyền tải thông tin chính xác, kịp thời đến giới truyền thông và công chúng. Nhưng liệu bạn đã thực sự hiểu rõ [**thông cáo là gì**](https://miccreative.vn/thong-cao-bao-chi-la-gi/) và cách để viết một bản thông cáo chuyên nghiệp?
+
+Bài viết từ MIC Creative sẽ cung cấp cái nhìn toàn diện về khái niệm, vai trò và các bước xây dựng thông cáo báo chí hiệu quả. Dù bạn là người mới trong ngành PR – truyền thông, hay đang làm việc trong doanh nghiệp cần nâng cao khả năng truyền thông nội bộ và đối ngoại, đây là nội dung rất đáng tham khảo.
