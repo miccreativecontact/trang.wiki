@@ -1,0 +1,2 @@
+Bạn có từng thấy một số tính năng lạ trên TikTok mà người khác chưa có? 
+Rất có thể đó là từ phiên bản thử nghiệm! Nếu bạn đang thắc mắc [**TikTok Beta là gì**](https://miccreative.vn/tiktok-beta-la-gi/) và có nên tham gia không, hãy xem ngay bài viết từ MIC Creative. Tất cả được giải thích rõ ràng, dễ hiểu – đặc biệt hữu ích nếu bạn là người sáng tạo nội dung muốn đi trước xu hướng!
