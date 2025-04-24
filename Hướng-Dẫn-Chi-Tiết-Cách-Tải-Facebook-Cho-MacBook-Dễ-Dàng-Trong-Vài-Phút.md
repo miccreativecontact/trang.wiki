@@ -1,0 +1,2 @@
+Bạn đang sử dụng MacBook và gặp khó khăn trong việc cài đặt Facebook? 
+Đừng lo, bài viết hướng dẫn chi tiết cách [**tải Facebook cho MacBook**](https://miccreative.vn/tai-facebook-cho-macbook/) sẽ giúp bạn giải quyết nhanh chóng. Từ cách sử dụng App Store cho đến mẹo dùng trình giả lập để trải nghiệm đầy đủ tính năng như trên điện thoại, tất cả đều được trình bày rõ ràng, dễ hiểu. Đừng bỏ lỡ nếu bạn muốn tối ưu hóa trải nghiệm mạng xã hội ngay trên chiếc MacBook của mình!
