@@ -1,0 +1,2 @@
+Bạn muốn tăng lượt tiếp cận cho fanpage nhưng ngân sách eo hẹp? 
+Đừng lo, đã có [**hướng dẫn chạy quảng cáo fanpage miễn phí**](https://miccreative.vn/huong-dan-chay-quang-cao-fanpage-mien-phi/) cực chi tiết từ MIC Creative. Bài viết chia sẻ những phương pháp hiệu quả giúp bạn quảng bá fanpage mà không tốn một đồng, phù hợp cho người mới bắt đầu hoặc doanh nghiệp nhỏ muốn tối ưu chi phí.
