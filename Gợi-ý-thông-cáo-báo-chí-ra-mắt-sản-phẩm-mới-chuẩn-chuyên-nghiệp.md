@@ -1,0 +1,2 @@
+Khi ra mắt sản phẩm mới, việc soạn một bản thông cáo báo chí rõ ràng, ấn tượng là yếu tố quan trọng giúp doanh nghiệp thu hút sự quan tâm từ truyền thông và khách hàng. 
+Nếu bạn chưa biết bắt đầu từ đâu, hãy tham khảo ngay [**thông cáo báo chí ra mắt sản phẩm mới**](https://miccreative.vn/mau-thong-cao-bao-chi/) tại MIC Creative. Bài viết cung cấp mẫu sẵn có, dễ chỉnh sửa, phù hợp với nhiều ngành nghề và mục đích truyền thông.
