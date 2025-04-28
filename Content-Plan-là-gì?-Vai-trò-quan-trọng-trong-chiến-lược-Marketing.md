@@ -1,0 +1,1 @@
+Bạn đang tìm hiểu [**content plan**](https://miccreative.vn/content-plan-la-gi/) là gì và tại sao nó lại đóng vai trò then chốt trong mọi chiến dịch marketing? Bài viết từ MIC Creative sẽ giúp bạn hiểu rõ khái niệm content plan, các bước xây dựng kế hoạch nội dung hiệu quả, cũng như những mẹo hay để tối ưu chiến lược truyền thông, tăng trưởng thương hiệu bền vững.
