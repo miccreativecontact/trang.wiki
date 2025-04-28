@@ -1,0 +1,2 @@
+Bạn đang tìm kiếm [**cách lấy mã khuyến mại Google Adwords**](https://miccreative.vn/huong-dan-nhan-uu-dai-cho-nguoi-dung-moi-google-ads/) để tối ưu chi phí quảng cáo? 
+Hãy tham khảo ngay hướng dẫn chi tiết từ MIC Creative để nhanh chóng nhận ưu đãi hấp dẫn dành cho người dùng mới. Ngoài ra, nếu bạn cũng đang quan tâm đến [**cách buff tim TikTok**](https://miccreative.vn/huong-dan-nhan-uu-dai-cho-nguoi-dung-moi-google-ads/), bài viết sẽ gợi ý thêm những phương pháp giúp tăng tương tác nhanh chóng, hiệu quả mà vẫn an toàn cho tài khoản.
